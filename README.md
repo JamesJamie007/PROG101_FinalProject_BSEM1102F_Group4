@@ -6,10 +6,10 @@ This is Final Project for Programming Logic and Design, Designing Digital Soluti
 | No. | Name | Student ID |
 | --- | --- | --- |
 | 1 |Ahmeda Koroma |905006517 |
-| 2 |Albert David Pessima  | |905006560
-| 3 |Mariama Sia Marah | |905006533
-| 4 |James Foday Conteh | |905006554
-| 5 |Jariatu Judith Kamara | |905006o95
+| 2 |Albert David Pessima  |905006560 |
+| 3 |Mariama Sia Marah | 905006533|
+| 4 |James Foday Conteh |905006554 |
+| 5 |Jariatu Judith Kamara |905006095 |
 
 
 ## Repository Contents
