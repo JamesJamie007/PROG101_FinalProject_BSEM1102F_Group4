@@ -226,7 +226,8 @@ The following categories demonstrate our system's logic only. Actual thresholds 
 
 # 7. FLOW CHART FOR OUR SYSTEM SAFEPATH
 
-![SafePath Flowchart](assets/safepath_flowchart.png)
+<img width="1680" height="3658" alt="SafePath_Flowgorithm - Main good" src="https://github.com/user-attachments/assets/18febc52-197a-4bdc-9463-ff7623cfd10a" />
+
 
 # 8. PSEUDOCODE FOR OUR SYSTEM SAFEPATH
 
