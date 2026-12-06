@@ -1,22 +1,16 @@
 # PROG101_FinalProject_BSEM1102F_Group4
-This is Final Project for Programming Logic and Design. This project presents a comprehensive software design for SafePath; a Smart Disaster Prediction and Emergency Guidance system.
-
-
-# PROG101_FinalProject_Class_GroupName
-
-**PROG101 | PRINCIPLES OF PROGRAMMING LOGIC AND DESIGN**
-**Final Group Project: Designing Digital Solutions for Sierra Leone Using Programming Logic, Digital Public Goods and Open Source Principles**
-
-Limkokwing University of Creative Technology, Sierra Leone | Department of Information & Communications Technology | Semester 01, September 2026 to January 2027 | Examiner: Elijah Fullah
+This is Final Project for Programming Logic and Design, Designing Digital Solutions for Sierra Leone Using Programming Logic, Digital Public Goods and Open Source Principles. This project presents a comprehensive software design for SafePath; a Smart Disaster Prediction and Emergency Guidance system.
 
 ## Group Members
 
 | No. | Name | Student ID |
 | --- | --- | --- |
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
+| 1 |Ahmeda Koroma |905006517 |
+| 2 |Albert David Pessima  | |905006560
+| 3 |Mariama Sia Marah | |905006533
+| 4 |James Foday Conteh | |905006554
+| 5 |Jariatu Judith Kamara | |905006o95
+
 
 ## Repository Contents
 
