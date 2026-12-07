@@ -226,49 +226,37 @@ The following categories demonstrate our system's logic only. Actual thresholds 
 
 # 7. FLOW CHART FOR OUR SYSTEM SAFEPATH
 
-<img width="1680" height="3658" alt="SafePath_Flowgorithm - Main good" src="https://github.com/user-attachments/assets/18febc52-197a-4bdc-9463-ff7623cfd10a" />
-
+https://photos.app.goo.gl/NhKNJ9HnEw7of3c59
 
 # 8. PSEUDOCODE FOR OUR SYSTEM SAFEPATH
 
 ```text
 
+
 Function Main
+    Declare Boolean hazardDetected
+    Declare Boolean alertApproved
+    Declare Boolean routeVerified
 
-    Declare Boolean credibleHazard
-
-    Output "Receive weather, rainfall, river-level and community data."
-
-    Output "Check data source, time, location and completeness."
-
-    Output "Process rainfall, river levels, slope and incident reports."
-
-    Output "Is there credible hazard evidence? Enter True or False:"
-
-    Input credibleHazard
-
-    If credibleHazard
-
-        Output "Classify risk level using approved agency guidance."
-
-        Output "Trigger alert and inform relevant authorities, such as NEMA, NDMA and local protection teams."
-
-        Output "Identify verified safe centres and safe evacuation routes."
-
-        Output "Send alerts and instructions; advise people to move to safe areas."
-
-        Output "Start site and route checks; maintain monitoring data."
-
+    Output "is a credible hazard dected"
+    Input hazardDetected
+    If hazardDetected = false
+        Output "no credible hazard dected.continue monitoring"
     Else
-
-        Output "Remain at GREEN level and continue monitoring."
-
-        Output "Store data and update routine monitoring logs."
-
+        Output "is the warning approved by an authorised officer"
+        Input alertapproved
+        If alertapproved = false
+            Output "alert not approved.continue monitoring"
+        Else
+            Output "is a safe route verified"
+            Input routeVerified
+            If routeVerified = true
+                Output "display verified shelter information and the checked safe route"
+            Else
+                Output "no safe route verified.follow official emergency responders"
+            End
+        End
     End
-
-    Output "All public warnings and evacuation instructions must be validated by authorized agencies."
-
 End
 
 ```
